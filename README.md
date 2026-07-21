@@ -6,9 +6,8 @@ Educational platform for courses, classes, coding tests, question banks, submiss
 
 | Part | Purpose |
 | --- | --- |
-| **Web app** | Teachers and students manage courses, tests, questions, and grading in the browser |
 | **API** | Auth, courses/classes, tests, submissions, notifications, and AI assistant |
-| **Desktop app** | Electron workspace: code editor, terminal, local run, exam mode |
+| **Desktop app** | Electron workspace: code editor, terminal, local run, exam mode, Teachers and students manage courses, tests, questions, and grading in the browser |
 
 Desktop installers (Windows, macOS, Linux) are published on [GitHub Releases](../../releases).
 
@@ -50,6 +49,7 @@ AssignPro uses a **Course → Class** hierarchy:
 - Assign to classes; total points from questions
 - Public test links
 - Students start, continue, auto-save answers, and submit once
+- Results after submit / grade (score, feedback, code, test-case outcomes)
 
 ---
 
@@ -125,5 +125,3 @@ Download the latest desktop builds from the [Releases](../../releases) page:
 - **Windows** — installer (`.exe`)
 - **macOS** — `.dmg` (Apple Silicon / Intel as published)
 - **Linux** — `.deb` and `.AppImage`
-
-The web app is used from the browser; the desktop app adds the local editor, terminal, and exam features above.
